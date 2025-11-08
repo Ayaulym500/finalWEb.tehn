@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer corner</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- ===== Bootstrap Navbar (адаптивный с бургером) ===== -->
+<nav class="navbar navbar-expand-lg" style="background-color: #f4c5dd; box-shadow: 0 2px 6px rgba(0,0,0,0.05); font-family: 'Times New Roman';">
+  <div class="container-fluid px-4">
+    
+    <!-- ЛОГО -->
+    <a class="navbar-brand d-flex align-items-center" href="#" style="color: #6C2A3B; font-weight: 600; font-size: 1.4rem;">
+      <img src="too_classic.png" alt="Sugar Bloom Logo" width="40" height="auto" class="me-2">
+      Sugar Bloom
+    </a>
+
+    <!-- Гамбургер -->
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <!-- Кастомная иконка бургер-меню -->
+      <span class="navbar-toggler-icon" style="filter: invert(41%) sepia(16%) saturate(1457%) hue-rotate(300deg) brightness(90%) contrast(90%);"></span>
+    </button>
+
+    <!-- Ссылки -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link" href="../../../home/FINAL-web-main/homepage.html" style="color: #6C2A3B; font-weight: 500;">HOME</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="../../../menu/final_menu-main/menu.html" style="color: #6C2A3B; font-weight: 500;">MENU</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="review.html" style="color: #FF70A6; font-weight: 700; border-bottom: 2px solid #FF70A6; padding-bottom: 3px;">REVIEW</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="../../../AboutUs/Project-main/index.html" style="color: #6C2A3B; font-weight: 500;">ABOUT US</a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+
+<!-- <header>
+        <h1>Customer corner </h1>
+        <p>Share your thoughts and ask questions</p>
+    </header> -->
+
+    <!-- Reviews -->
+    <section class="review-section">
+        <h2>Customer Reviews</h2>
+        <form id="reviewForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <textarea id="reviewText" placeholder="Write your review..." required></textarea>
+            <button type="submit">Submit Review</button>
+        </form>
+        <div id="reviewsList">
+            <h3>Recent Reviews:</h3>
+            <ul></ul>
+        </div>
+    </section>
+
+
+<section class="image-slider">
+    <h1>Reviews</h1>
+
+  <div class="slider-track">
+    <img src="image1.jpeg" alt="Glazed Donut">
+    <img src="image2.jpeg" alt="Chocolate Donut">
+    <img src="image3.jpeg" alt="Strawberry Donut">
+    <img src="image4.jpeg" alt="Sprinkle Donut">
+    <img src="image5.jpeg" alt="Glazed Donut">
+    <img src="image6.jpeg" alt="Chocolate Donut">
+    <img src="image7.jpeg" alt="Strawberry Donut">
+  </div>
+</section>
+
+
+
+<!-- User Questions -->
+    <section class="question-section">
+        <h2>Ask a Question</h2>
+        <form id="questionForm">
+            <input type="text" id="qName" placeholder="Your Name" required>
+            <textarea id="qText" placeholder="Write your question..." required></textarea>
+            <button type="submit">Submit Question</button>
+        </form>
+        
+    </section>
+
+    <!-- freq -->
+    <section class="faq-section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-item">
+            <div class="faq-question">How can I place an order?</div>
+            <div class="faq-answer">You can order donuts directly from our website by choosing your favorites and adding them to the cart.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">Do you offer delivery?</div>
+            <div class="faq-answer">Yes! We deliver across the city within 30–60 minutes depending on your location.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">Can I customize my donuts?</div>
+            <div class="faq-answer">Of course! You can choose your glaze, toppings, and filling when placing your order.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">Are your donuts suitable for vegans?</div>
+            <div class="faq-answer">Yes, we offer vegan-friendly and gluten-free options.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">Can I pre-order for a party or event?</div>
+            <div class="faq-answer">Absolutely! Please contact us at least 24 hours in advance for bulk or custom orders.</div>
+        </div>
+    </section>
+
+    <footer>
+        <p>2025 Sweet Donuts — Made with love 💗</p>
+    </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
